@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! This project showcases my skills, proj
 
  🚀 Live Demo
 
-https://vithyasri1.github.io/vithya-portfolio/
+https://vithyasri1.github.io/Portfolio/
 
 ✨ Features
 
